@@ -66,8 +66,25 @@
 
 ## 📊 GitHub stats
 
+<!-- Cards below are generated daily by .github/workflows/profile-cards.yml -->
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" width="49%" />
+</p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=NasserHossam&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NasserHossam/NasserHossam/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/NasserHossam/NasserHossam/output/github-snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
 </p>
 
 ---
